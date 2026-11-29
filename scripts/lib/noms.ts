@@ -171,6 +171,9 @@ export const VARIANTES_DAFFICHAGE: [base: string, feuille: string][] = [
   ["Ma'a Nonu", "Ma A Allan Nonu"],
   // Orthographe : la feuille perd le « h ».
   ["Sikhumbuzo Notshe", "Sikumbuzo Notshe"],
+  // La LNR sépare le « Mac » ; la presse écrit « McFarland », retenu le
+  // 29 novembre 2026 sur demande de Jérémy (La Rochelle, J10 2026-2027).
+  ["Théo McFarland", "Théo Mac Farland"],
   // LES TROIS PREMIÈRES DU CAMP CATALAN, sorties le 23 septembre 2026 par
   // le premier passage de l'audit sur `--usap`. Chacune se répète sur
   // *toutes* les feuilles de son homme — treize fois pour Ritchie,
