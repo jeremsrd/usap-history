@@ -187,6 +187,15 @@ const COMPOSITIONS_ARBITREES: Record<
     numero: 17,
     pourquoi: "la LNR pointe la fiche de Mathys Lotrian au n°17 ; c'est Sacha, pilier gauche",
   },
+  // La composition rochelaise de la LNR n'a que vingt-deux noms, le n°22
+  // manquant, et ses faits font entrer Tevita Ofa à la 75ᵉ pour Sacha
+  // Elissalde ; le journal du lendemain donne « Elissalde (Ofa, 75) ».
+  // `fix-remplacant-2026-11-28.ts` a ajouté la ligne. Seul le n°22 est tu.
+  "2026-11-28": {
+    camp: "adversaire",
+    numero: 22,
+    pourquoi: "la LNR oublie le n°22 rochelais, Tevita Ofa, entré à la 75ᵉ",
+  },
 };
 
 type Gravite =

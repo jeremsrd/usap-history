@@ -197,6 +197,7 @@ diffère.
 | `[homonyme] … laissé de côté` | deux personnes, même patronyme | vérifier la fiche citée ; si ce sont bien deux hommes, laisser créer |
 | `Compositions non publiées par la LNR` | archive muette | essayer `prod2.lnr.fr`, qui archive mieux ; en dernier recours, composition à la main recoupée avec les changements (cf. `seed-lineup-barrage-2022.ts`) |
 | `N joueurs sur la feuille, N au moins` | la LNR oublie un remplaçant | accepté tel quel si les quinze titulaires sont là. **L'effectif attendu dépend de l'époque** — cf. `effectifDeFeuille()` |
+| `changement … non apparié` sur un entrant absent des vingt-trois | le remplaçant oublié est entré en jeu | le recouper au journal, ajouter la ligne au dossard libre avec attestation, la taire dans `COMPOSITIONS_ARBITREES` (cf. `fix-remplacant-2026-11-28.ts`, Ofa à La Rochelle) |
 | `réalisations incohérentes` | score courant fautif | lire les faits du match ; le total final fait foi |
 | `N point(s) inexpliqué(s)` | transformation non inscrite | le script la rattrape sur les deux camps ; s'il échoue encore, la feuille est fautive |
 | `… hors composition` sur un auteur | essai collectif, ou composition fausse | soupçonner la base avant la source |
