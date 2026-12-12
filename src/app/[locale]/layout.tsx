@@ -8,6 +8,7 @@ import { dictionnaire } from "@/i18n/dictionnaire";
 import { NAV_LINKS } from "@/lib/constants";
 import { SITE_URL } from "@/lib/seo";
 import { notFound } from "next/navigation";
+import Script from "next/script";
 import "../globals.css";
 
 /**
@@ -105,6 +106,16 @@ export default async function RootLayout({
             <Footer langue={langue} />
           </div>
         </ThemeProvider>
+        {/* Mesure d'audience sans cookie : Umami sur le serveur de Millorem
+            (stats.millorem.com, OVHcloud, France), en production seulement —
+            ni en local ni sur les aperçus de Vercel. Cf. page Confidentialité. */}
+        {process.env.VERCEL_ENV === "production" && (
+          <Script
+            src="https://stats.millorem.com/script.js"
+            data-website-id="6e9b50fd-a983-4874-8d6f-a79a51cc4c54"
+            strategy="afterInteractive"
+          />
+        )}
       </body>
     </html>
   );

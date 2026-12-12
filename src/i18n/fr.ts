@@ -1060,10 +1060,10 @@ export const fr = {
   confidentialite: {
     titre: "Politique de confidentialité",
     metaTitre: "Politique de confidentialité - USAP Historia",
-    metaDescription: "Ce que le site USAP Historia collecte de ses visiteurs — rien —, ce qu'il publie sur les joueurs, et les droits de chacun.",
+    metaDescription: "Ce que le site USAP Historia sait de ses visiteurs — presque rien —, ce qu'il publie sur les joueurs, et les droits de chacun.",
     visiteursTitre: "Les visiteurs",
     visiteursP1:
-      "Le site ne collecte aucune donnée sur ses visiteurs : pas de compte, pas de formulaire, pas de lettre d'information, pas de mesure d'audience, pas de traceur.",
+      "Le site ne collecte aucune donnée personnelle sur ses visiteurs : pas de compte, pas de formulaire, pas de lettre d'information, pas de traceur. Il compte ses visites de façon anonyme avec Umami, un outil de statistiques sans cookie installé sur un serveur de Millorem hébergé en France (OVHcloud) : il n'enregistre pas l'adresse IP, aucune donnée n'est transmise à un tiers, et les statistiques sont effacées au bout de 25 mois.",
     visiteursP2:
       "Il ne dépose aucun cookie, et n'affiche donc pas de bandeau de consentement. Le choix du thème clair ou sombre est mémorisé dans le navigateur, sur l'appareil, et n'en sort pas.",
     visiteursP3:
@@ -1084,7 +1084,7 @@ export const fr = {
     droitsP2:
       "Une réclamation peut être adressée à la Commission nationale de l'informatique et des libertés (cnil.fr).",
     miseAJourTitre: "Mise à jour",
-    miseAJourP1: "Cette politique est datée du 14 septembre 2026 ; elle sera revue si le site venait à collecter quoi que ce soit de ses visiteurs.",
+    miseAJourP1: "Cette politique est datée du 12 décembre 2026 (ajout de la mesure d'audience sans cookie) ; elle sera revue si le site venait à collecter autre chose de ses visiteurs.",
   },
   theme: {
     versClair: "Passer en mode clair",

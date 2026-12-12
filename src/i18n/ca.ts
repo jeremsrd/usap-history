@@ -995,10 +995,10 @@ export const ca = {
   confidentialite: {
     titre: "Política de privadesa",
     metaTitre: "Política de privadesa - USAP Historia",
-    metaDescription: "El que el lloc USAP Historia recull dels seus visitants — res —, el que publica sobre els jugadors, i els drets de cadascú.",
+    metaDescription: "El que el lloc USAP Historia sap dels seus visitants — gairebé res —, el que publica sobre els jugadors, i els drets de cadascú.",
     visiteursTitre: "Els visitants",
     visiteursP1:
-      "El lloc no recull cap dada dels seus visitants : ni compte, ni formulari, ni butlletí, ni mesura d'audiència, ni rastrejador.",
+      "El lloc no recull cap dada personal dels seus visitants : ni compte, ni formulari, ni butlletí, ni rastrejador. Compta les visites de manera anònima amb Umami, una eina d'estadístiques sense galetes instal·lada en un servidor de Millorem allotjat a França (OVHcloud) : no desa l'adreça IP, no es transmet cap dada a tercers, i les estadístiques s'esborren al cap de 25 mesos.",
     visiteursP2:
       "No desa cap galeta, i per tant no mostra cap bàner de consentiment. La tria del tema clar o fosc es desa al navegador, a l'aparell, i no en surt.",
     visiteursP3:
@@ -1019,7 +1019,7 @@ export const ca = {
     droitsP2:
       "Es pot adreçar una reclamació a la Commission nationale de l'informatique et des libertés (cnil.fr).",
     miseAJourTitre: "Actualització",
-    miseAJourP1: "Aquesta política és datada del 14 de setembre de 2026 ; serà revisada si el lloc arribés a recollir qualsevol dada dels seus visitants.",
+    miseAJourP1: "Aquesta política és datada del 12 de desembre de 2026 (afegida la mesura d'audiència sense galetes) ; serà revisada si el lloc arribés a recollir qualsevol altra dada dels seus visitants.",
   },
   theme: {
     versClair: "Passar al mode clar",
