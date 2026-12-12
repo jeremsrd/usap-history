@@ -998,7 +998,7 @@ export const ca = {
     metaDescription: "El que el lloc USAP Historia sap dels seus visitants — gairebé res —, el que publica sobre els jugadors, i els drets de cadascú.",
     visiteursTitre: "Els visitants",
     visiteursP1:
-      "El lloc no recull cap dada personal dels seus visitants : ni compte, ni formulari, ni butlletí, ni rastrejador. Compta les visites de manera anònima amb Umami, una eina d'estadístiques sense galetes instal·lada en un servidor de Millorem allotjat a França (OVHcloud) : no desa l'adreça IP, no es transmet cap dada a tercers, i les estadístiques s'esborren al cap de 25 mesos.",
+      "El lloc no recull cap dada personal dels seus visitants : ni compte, ni formulari, ni butlletí, ni rastrejador. Compta les visites de manera anònima amb Umami, una eina d'estadístiques sense galetes instal·lada en un servidor de Millorem allotjat per OVHcloud a la Unió Europea (Polònia) : no desa l'adreça IP, no es transmet cap dada a tercers, i les estadístiques s'esborren al cap de 25 mesos.",
     visiteursP2:
       "No desa cap galeta, i per tant no mostra cap bàner de consentiment. La tria del tema clar o fosc es desa al navegador, a l'aparell, i no en surt.",
     visiteursP3:

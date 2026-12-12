@@ -107,7 +107,7 @@ export default async function RootLayout({
           </div>
         </ThemeProvider>
         {/* Mesure d'audience sans cookie : Umami sur le serveur de Millorem
-            (stats.millorem.com, OVHcloud, France), en production seulement —
+            (stats.millorem.com, OVHcloud, Pologne), en production seulement —
             ni en local ni sur les aperçus de Vercel. Cf. page Confidentialité. */}
         {process.env.VERCEL_ENV === "production" && (
           <Script

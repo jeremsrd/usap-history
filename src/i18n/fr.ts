@@ -1063,7 +1063,7 @@ export const fr = {
     metaDescription: "Ce que le site USAP Historia sait de ses visiteurs — presque rien —, ce qu'il publie sur les joueurs, et les droits de chacun.",
     visiteursTitre: "Les visiteurs",
     visiteursP1:
-      "Le site ne collecte aucune donnée personnelle sur ses visiteurs : pas de compte, pas de formulaire, pas de lettre d'information, pas de traceur. Il compte ses visites de façon anonyme avec Umami, un outil de statistiques sans cookie installé sur un serveur de Millorem hébergé en France (OVHcloud) : il n'enregistre pas l'adresse IP, aucune donnée n'est transmise à un tiers, et les statistiques sont effacées au bout de 25 mois.",
+      "Le site ne collecte aucune donnée personnelle sur ses visiteurs : pas de compte, pas de formulaire, pas de lettre d'information, pas de traceur. Il compte ses visites de façon anonyme avec Umami, un outil de statistiques sans cookie installé sur un serveur de Millorem hébergé par OVHcloud dans l’Union européenne (Pologne) : il n'enregistre pas l'adresse IP, aucune donnée n'est transmise à un tiers, et les statistiques sont effacées au bout de 25 mois.",
     visiteursP2:
       "Il ne dépose aucun cookie, et n'affiche donc pas de bandeau de consentement. Le choix du thème clair ou sombre est mémorisé dans le navigateur, sur l'appareil, et n'en sort pas.",
     visiteursP3:
