@@ -138,8 +138,12 @@ async function main() {
     ["Connacht", "The Sportsground"], ["London Irish", "Madejski Stadium"], ["Worcester", "Sixways"], ["Rovigo", "Stadio Mario Battaglini"],
     ["Gernika", "Estadio Urbieta"], ["Ulster", "Ravenhill Stadium"], ["Dragons", "Rodney Parade"],
   ];
+  // Pages où le stade n'a pas d'article à lui : on renvoie à celle du club,
+  // qui le nomme dans son infobox (« Estadio Urbieta » répond 404, 14/12/2026).
+  const pageDuStade: Record<string, string> = { "Estadio Urbieta": "Gernika Rugby Taldea" };
   for (const [c, stade] of europeens) {
-    lignes.push({ entite: "Opponent", entiteId: await club(c), champ: "venueId", degre: "PROBABLE", source: `Wikipédia, « ${stade} »`, sourceUrl: WIKI(stade),
+    const page = pageDuStade[stade] ?? stade;
+    lignes.push({ entite: "Opponent", entiteId: await club(c), champ: "venueId", degre: "PROBABLE", source: `Wikipédia, « ${page} »`, sourceUrl: WIKI(page),
       note: "Terrain posé à la main d'après Wikipédia, l'EPCR et ESPN ne donnant pas le stade ; c'est le terrain d'aujourd'hui." });
   }
 

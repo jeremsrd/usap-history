@@ -178,6 +178,10 @@ export const VARIANTES_DAFFICHAGE: [base: string, feuille: string][] = [
   // « Tu'ungafasi », retenu le 6 décembre 2026 sur demande de Jérémy
   // (Clermont, J11 2026-2027).
   ["Ofa Tu'ungafasi", "Aniseto Ofa He Mooni Tuungafasi"],
+  // L'EPCR écrit le prénom d'usage de deux Catalans de l'effectif, seuls de
+  // leur patronyme en base (USAP-Zebre du 13 décembre 2026, Challenge J2).
+  ["Lachlan Swinton", "Lachie Swinton"],
+  ["Eneriko Buliruarua", "Riko Buliruarua"],
   // LES TROIS PREMIÈRES DU CAMP CATALAN, sorties le 23 septembre 2026 par
   // le premier passage de l'audit sur `--usap`. Chacune se répète sur
   // *toutes* les feuilles de son homme — treize fois pour Ritchie,
