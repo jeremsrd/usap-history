@@ -159,6 +159,9 @@ const DISTINCTS: [string, string][] = [
   ["Robert Sidoli", "Peter Sidoli"],
   ["Iker Olaeta", "Inigo Olaeta"],
   ["Grégory Le Corvec", "Mattéo Le Corvec"],
+  // Père et fils, tous deux n°9 de Bayonne : Julien, né en 1977, sur les
+  // feuilles de 2006 à 2009 ; Baptiste, né en 2006, le 19 décembre 2026.
+  ["Julien Tilloles", "Baptiste Jules Tilloles"],
   // Lot À VOIR, arbitré le 30 août 2026 sur les feuilles officielles.
   ["Jonathan Gray", "Richie Gray"],
   ["Guillaume Marchand", "Julien Marchand"],
